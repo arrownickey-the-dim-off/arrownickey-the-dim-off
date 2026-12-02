@@ -38,5 +38,7 @@
     <a href="https://t.me/dimoff_art"><img src="https://img.shields.io/badge/Telegram-402121?style=for-the-badge&logo=telegram&logoColor=white"></a>
 </p>
 
+<img src="https://64.media.tumblr.com/c711f6ecbc7d721b189f9739a9344d9c/f6096ff50919272b-fd/s1280x1920/578b6a9692cb29cd36fa18fdfee07b8ea125389d.pnj">
+
 𝐈'𝐦 𝐣𝐮𝐬𝐭 𝐚 𝐩𝐚𝐭𝐡𝐞𝐭𝐢𝐜 𝐜𝐫𝐞𝐚𝐭𝐮𝐫𝐞 𝐨𝐟 𝐦𝐞𝐚𝐭 𝐚𝐧𝐝 𝐛𝐫𝐞𝐰 (𝐜)
 </div>
